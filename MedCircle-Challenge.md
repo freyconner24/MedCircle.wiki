@@ -5,6 +5,10 @@ $ git clone <repo_url>
 ```
 
 ```
+$ cd MedCircle
+```
+
+```
 $ npm install
 ```
 
