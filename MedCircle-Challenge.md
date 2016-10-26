@@ -12,4 +12,4 @@ $ npm install
 $ node server
 ```
 
-Go to: [http://localhost:4000](localhost)
+Go to: [Localhost](http://localhost:4000)
